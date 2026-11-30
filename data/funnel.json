@@ -3,81 +3,81 @@
     {
       "key": "raw",
       "label": "Collected",
-      "count": 3434
+      "count": 7151
     },
     {
       "key": "unique_articles",
       "label": "Unique articles",
-      "count": 2361
+      "count": 5034
     },
     {
       "key": "relevant",
       "label": "Relevant",
-      "count": 818
+      "count": 1043
     },
     {
       "key": "in_scope",
       "label": "In scope",
-      "count": 772
+      "count": 956
     },
     {
       "key": "events",
       "label": "Events",
-      "count": 657
+      "count": 837
     }
   ],
   "per_state": {
     "KA": {
-      "raw": 772,
-      "unique_articles": 555,
-      "relevant": 244,
-      "in_scope": 240,
-      "events": 187
+      "raw": 1670,
+      "unique_articles": 1214,
+      "relevant": 345,
+      "in_scope": 321,
+      "events": 264
     },
     "TG": {
-      "raw": 650,
-      "unique_articles": 449,
-      "relevant": 139,
-      "in_scope": 130,
-      "events": 117
+      "raw": 1418,
+      "unique_articles": 1070,
+      "relevant": 171,
+      "in_scope": 159,
+      "events": 144
     },
     "TN": {
-      "raw": 674,
-      "unique_articles": 487,
-      "relevant": 163,
-      "in_scope": 133,
-      "events": 121
+      "raw": 1338,
+      "unique_articles": 954,
+      "relevant": 216,
+      "in_scope": 167,
+      "events": 157
     },
     "UP": {
-      "raw": 677,
-      "unique_articles": 432,
-      "relevant": 178,
-      "in_scope": 177,
-      "events": 155
+      "raw": 1404,
+      "unique_articles": 893,
+      "relevant": 213,
+      "in_scope": 211,
+      "events": 186
     },
     "OD": {
-      "raw": 661,
-      "unique_articles": 438,
-      "relevant": 94,
-      "in_scope": 92,
-      "events": 77
+      "raw": 1321,
+      "unique_articles": 903,
+      "relevant": 98,
+      "in_scope": 98,
+      "events": 86
     }
   },
   "dropped": {
-    "no_ai_term": 853,
-    "no_gov_term": 667,
-    "excluded": 1,
-    "central_only": 22,
-    "out_of_scope_state": 46
+    "no_ai_term": 2754,
+    "no_gov_term": 1200,
+    "central_only": 33,
+    "excluded": 4,
+    "out_of_scope_state": 87
   },
   "note": "Raw, unique and relevant are counted by the state whose query found the article; in scope and events by the state named in the headline.",
-  "merges": 115,
+  "merges": 119,
   "largest_cluster": 14,
   "flags": {
-    "state_from_query": 84,
-    "multi_state": 4
+    "state_from_query": 153,
+    "multi_state": 5
   },
   "missing_dates": 0,
-  "last_updated": "2026-11-19T18:19+05:30",
-  "version": "v2026.11.19"
+  "last_updated": "2026-11-30T17:40+05:30",
+  "version": "v2026.11.30"
 }
